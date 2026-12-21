@@ -17,8 +17,8 @@ const products = [
     category: 'roasted',
     tagline: 'High-protein crunch, roasted dry.',
     description:
-      'Whole cashews and pumpkin seeds dry-roasted with a pinch of black pepper. Crunchy, protein-rich and made without a drop of oil.',
-    ingredients: ['Cashew', 'Pumpkin Seeds', 'Black Pepper', 'Rock Salt'],
+      'Broken cashews and pumpkin seeds dry-roasted with a pinch of black pepper. Crunchy, protein-rich and made without a drop of oil.',
+    ingredients: ['Broken Cashew', 'Pumpkin Seeds', 'Black Pepper', 'Rock Salt'],
     badges: [NO_OIL, NO_FRY, 'High protein'],
     highlights: ['High in plant protein', 'Magnesium & zinc from pumpkin seeds', 'Oil-free roasted crunch'],
     variants: [
@@ -47,8 +47,8 @@ const products = [
     category: 'roasted',
     tagline: 'Dry-roasted with black pepper. Zero oil.',
     description:
-      'Premium cashews dry-roasted with freshly ground black pepper. Buttery, peppery and completely oil-free.',
-    ingredients: ['Cashew', 'Black Pepper', 'Rock Salt'],
+      'Broken cashews dry-roasted with freshly ground black pepper. Buttery, peppery and completely oil-free.',
+    ingredients: ['Broken Cashew', 'Black Pepper', 'Rock Salt'],
     badges: [NO_OIL, NO_FRY],
     highlights: ['Heart-friendly fats', 'Copper & magnesium', 'Zero oil'],
     variants: [
